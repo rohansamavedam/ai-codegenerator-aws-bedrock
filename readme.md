@@ -1,1 +1,1 @@
-## AI Code Generation Project using AWS Bedrockk
+## AI Code Generation Project using AWS Bedrock
